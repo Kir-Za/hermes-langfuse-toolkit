@@ -1,0 +1,11 @@
+{
+  "role": "researcher",
+  "profile": "default",
+  "home": "/srv/research/home",
+  "package": "research-policy",
+  "langfuse_base_url": "https://langfuse.example",
+  "status_home": "/srv/research/gateway",
+  "bundled_skills": "/srv/hermes/skills",
+  "hermes_cli": "/srv/hermes/bin/hermes",
+  "bootstrap": false
+}

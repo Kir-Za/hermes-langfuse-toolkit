@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-langfuse-toolkit"
+version = "0.1.0"
+description = "Bounded Langfuse Skills publication and deterministic native Hermes activation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+hermes-langfuse = "hermes_langfuse_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hermes_langfuse_toolkit*"]
+
+[tool.setuptools.package-data]
+hermes_langfuse_toolkit = ["data/langfuse/*", "data/langfuse/references/*.md", "data/editor/*.md"]

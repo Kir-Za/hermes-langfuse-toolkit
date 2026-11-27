@@ -1,0 +1,21 @@
+{
+  "commit": "f0bcb13088b490c04b3f4870bace17f6d57b199c",
+  "files": {
+    "LICENSE": "c516c4e125d1c11a13637602a8e0b88c1453b07b209277b4db1fe3e3e3c380fa",
+    "skills/langfuse/SKILL.md": "0f7b3ea0f8738a8828aa267d9cc11e2bccd154c56458224d689fa2af2d8da10d",
+    "skills/langfuse/references/ci-cd.md": "3982cd4f5ed88c4402a1fccdb8289e8caedab482f122fc0c8ca712e6a727d2c0",
+    "skills/langfuse/references/cli.md": "3e1f6eb1f7d427871d6fbe5d7203e7aa0ed582348c97b9e67aff59bcac526b0b",
+    "skills/langfuse/references/cost-optimization.md": "4e046ff992158272ba17c6dc50adea3585440cedd1af7cf43b12f0745eb791c5",
+    "skills/langfuse/references/create-dataset.md": "583e4b4391d0c593233e6b2b899194046c40afd1f5755b7cf39b51ecf9996542",
+    "skills/langfuse/references/error-analysis.md": "9af27e709256d11b78e7cb123f0f6476eb53b7b3e893dc3a40aed54f6afbd197",
+    "skills/langfuse/references/instrumentation.md": "70177a77d11fb2c26317a752ebc07dc9c13db5df25d87d36caa3d63fe1b16078",
+    "skills/langfuse/references/judge-calibration.md": "95edd5f90aae53218cff3e696484079b14a1dba1fa0779940abcb4782285efda",
+    "skills/langfuse/references/prompt-engineering.md": "671c6ff54febec23fe5200408e56410b1e4d42bc7d8bd592cf60d112ae991c5e",
+    "skills/langfuse/references/prompt-migration.md": "c194a0df3614bf8ebfabab5a1729538d276fad8d6ba89fac3b2cfed38a3ff5bc",
+    "skills/langfuse/references/setting-up-evals.md": "bb17bd66132bd05d43f234c820cd12d19403d53bb657ab441c0039248cd61c3a",
+    "skills/langfuse/references/skill-feedback.md": "4a95834cdaacfd4248bdd1a079550981472803a461f824a0b2cc506e055f50c7",
+    "skills/langfuse/references/user-feedback.md": "1111706198dad1adeea04fd700688b44b8a16ed9459b77198d6ce6a04556f2d6",
+    "skills/langfuse/references/v4-project-migration.md": "59108e319d6a5e791101bbd122b7775bcbb65978bf766137314652eeef145b13"
+  },
+  "repository": "https://github.com/langfuse/skills"
+}

@@ -1,0 +1,7 @@
+include README.md
+recursive-include docs *.md
+recursive-include examples *.json *.py
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include hermes_langfuse_toolkit/data *
+exclude **/__pycache__/*
